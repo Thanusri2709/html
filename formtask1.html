@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formtask1</title>
+</head>
+<body>
+    <h2>Registration Form</h2>
+
+  <table>
+    <form action="#" method="post">
+      <tr>
+        <td><label for="name">Full Name</label></td>
+        <td><input type="text" id="name" name="name" placeholder="Enter your name" required></td>
+      </tr>
+      <tr>
+        <td><label for="email">Email</label></td>
+        <td><input type="email" id="email" name="email" placeholder="example@mail.com" required></td>
+      </tr>
+      <tr>
+        <td><label for="password">Password</label></td>
+        <td><input type="password" id="password" name="password" required></td>
+      </tr>
+      <tr>
+        <td><label for="DOB">DOB</label></td>
+        <td><input type="date" id="DOB">  </td>
+      </tr>
+      <tr>
+        <td><label for="gender">Gender</label></td>
+        <td>
+          <input type="radio" id="male" name="gender" value="male">
+          <label for="male">Male</label>
+          <input type="radio" id="female" name="gender" value="female">
+          <label for="female">Female</label>
+        </td>
+      </tr>
+      <tr>
+        <td><label for="course">Course</label></td>
+        <td>
+          <select id="course" name="course">
+            <option value="bca">BCA</option>
+            <option value="bsc">B.Sc</option>
+            <option value="bcom">B.Com</option>
+            <option value="ba">B.A</option>
+          </select>
+        </td>
+      </tr>
+      <tr>
+        <td><label for="">Subject</label></td>
+        <td><input type="checkbox"  name="course">Php<br>
+            <input type="checkbox"  name="course">python<br>
+            <input type="checkbox"  name="course">C++<br>
+            <input type="checkbox"  name="course">Tally<br>
+            <input type="checkbox"  name="course">AI and ML<br>
+        </td>
+      </tr>
+      <tr>
+        <td><label for="">Marksheet</label></td>
+        <td><input type="file"><br></td>
+      </tr>
+      <tr>
+        <td colspan="2" align="center">
+          <input type="submit" value="Register">
+          <input type="reset" value="Clear">
+        </td>
+      </tr>
+    </form>
+  </table>
+
+</body>
+</html>
